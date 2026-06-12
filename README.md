@@ -1,0 +1,1 @@
+Esta página web apresenta o equilíbrio entre o agronegócio e a sustentabilidade no Brasil. Com design moderno em tons de verde, destaca a importância da tecnologia, da agricultura familiar e da preservação ambiental para garantir o crescimento econômico e um futuro com qualidade de vida.
